@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub User Explorer | Portfolio Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Fixed header with title and navigation -->
+  <header class="header">
+    <div class="header-inner">
+      <h1 class="header-title">GitHub User Explorer</h1>
+      <p class="header-subtitle">Discover profiles and repositories from GitHub — a simple portfolio project.</p>
+      <nav class="nav">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <!-- User search section -->
+    <section class="search-section" id="home">
+      <h2 class="section-title">Search GitHub Users</h2>
+      <form class="search-form" action="#" method="get" id="search-form">
+        <input type="text" class="search-input" name="username" placeholder="Enter username..." aria-label="GitHub username" autocomplete="username">
+        <button type="submit" class="search-btn">Search</button>
+      </form>
+    </section>
+
+    <!-- User profile card -->
+    <section class="user-section" id="about">
+      <article class="profile-card">
+        <p class="profile-error" role="alert" aria-live="polite"></p>
+        <div class="profile-avatar-wrap">
+          <img src="" alt="" class="profile-avatar">
+        </div>
+        <div class="profile-empty">Search for a GitHub user to view profile information.</div>
+        <h3 class="profile-username"></h3>
+        <p class="profile-name"></p>
+        <p class="profile-bio"></p>
+        <div class="profile-stats"></div>
+      </article>
+    </section>
+
+    <!-- Repositories grid -->
+    <section class="repos-section">
+      <h2 class="section-title">Repositories</h2>
+        <div class="repos-grid"></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <p class="footer-copy">© 2025 GitHub User Explorer — Portfolio Project</p>
+    <a href="https://github.com" class="footer-link" target="_blank" rel="noopener">GitHub</a>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
